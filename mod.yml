@@ -1,0 +1,264 @@
+title: Pan the Ogre (Curvy)
+originalAuthor: Pan
+description: Add-on for Pan the Ogre. Fuller shape for her main outfit, Timeless River, Halloween Town, Christmas Town, Pride Lands, Space Paranoids, Port Royal and Disney Castle. Needs Pan the Ogre turned on too, and goes above it in the list.
+assets:
+- name: obj\P_EX030.mdlx
+  method: copy
+  source:
+  - name: obj\P_EX030.mdlx
+- name: obj\P_EX030_WM.mdlx
+  method: copy
+  source:
+  - name: obj\P_EX030_WM.mdlx
+- name: obj\P_EX030_CM.mdlx
+  method: copy
+  source:
+  - name: obj\P_EX030_CM.mdlx
+- name: obj\P_EX030_RTN.mdlx
+  method: copy
+  source:
+  - name: obj\P_EX030_RTN.mdlx
+- name: obj\P_EX030_NOBG_RTN.mdlx
+  method: copy
+  source:
+  - name: obj\P_EX030_NOBG_RTN.mdlx
+- name: obj\P_WI030.mdlx
+  method: copy
+  source:
+  - name: obj\P_WI030.mdlx
+- name: obj\P_WI030_RTN.mdlx
+  method: copy
+  source:
+  - name: obj\P_WI030_RTN.mdlx
+- name: obj\P_EX030_NM.mdlx
+  method: copy
+  source:
+  - name: obj\P_EX030_NM.mdlx
+- name: obj\P_EX030_NM_RTN.mdlx
+  method: copy
+  source:
+  - name: obj\P_EX030_NM_RTN.mdlx
+- name: obj\P_EX030_XM.mdlx
+  method: copy
+  source:
+  - name: obj\P_EX030_XM.mdlx
+- name: obj\P_EX030_XM_RTN.mdlx
+  method: copy
+  source:
+  - name: obj\P_EX030_XM_RTN.mdlx
+- name: obj\P_LK030.mdlx
+  method: copy
+  source:
+  - name: obj\P_LK030.mdlx
+- name: obj\P_LK030_RTN.mdlx
+  method: copy
+  source:
+  - name: obj\P_LK030_RTN.mdlx
+- name: obj\P_EX030_TR.mdlx
+  method: copy
+  source:
+  - name: obj\P_EX030_TR.mdlx
+- name: obj\P_EX030_TR_RTN.mdlx
+  method: copy
+  source:
+  - name: obj\P_EX030_TR_RTN.mdlx
+- name: obj\P_EX030_CA.mdlx
+  method: copy
+  source:
+  - name: obj\P_EX030_CA.mdlx
+- name: obj\P_EX030_CA_RTN.mdlx
+  method: copy
+  source:
+  - name: obj\P_EX030_CA_RTN.mdlx
+- name: obj\P_EX030_DC.mdlx
+  method: copy
+  source:
+  - name: obj\P_EX030_DC.mdlx
+- name: obj\P_EX030_DC_RTN.mdlx
+  method: copy
+  source:
+  - name: obj\P_EX030_DC_RTN.mdlx
+- name: remastered\obj\P_EX030.mdlx\-0.dds
+  method: copy
+  source:
+  - name: remastered\obj\P_EX030.mdlx\-0.dds
+- name: remastered\obj\P_EX030.mdlx\-1.dds
+  method: copy
+  source:
+  - name: remastered\obj\P_EX030.mdlx\-1.dds
+- name: remastered\obj\P_EX030_WM.mdlx\-0.dds
+  method: copy
+  source:
+  - name: remastered\obj\P_EX030_WM.mdlx\-0.dds
+- name: remastered\obj\P_EX030_WM.mdlx\-1.dds
+  method: copy
+  source:
+  - name: remastered\obj\P_EX030_WM.mdlx\-1.dds
+- name: remastered\obj\P_EX030_CM.mdlx\-0.dds
+  method: copy
+  source:
+  - name: remastered\obj\P_EX030_CM.mdlx\-0.dds
+- name: remastered\obj\P_EX030_CM.mdlx\-1.dds
+  method: copy
+  source:
+  - name: remastered\obj\P_EX030_CM.mdlx\-1.dds
+- name: remastered\obj\P_EX030_RTN.mdlx\-0.dds
+  method: copy
+  source:
+  - name: remastered\obj\P_EX030_RTN.mdlx\-0.dds
+- name: remastered\obj\P_EX030_RTN.mdlx\-1.dds
+  method: copy
+  source:
+  - name: remastered\obj\P_EX030_RTN.mdlx\-1.dds
+- name: remastered\obj\P_EX030_RTN.mdlx\-2.dds
+  method: copy
+  source:
+  - name: remastered\obj\P_EX030_RTN.mdlx\-2.dds
+- name: remastered\obj\P_EX030_NOBG_RTN.mdlx\-0.dds
+  method: copy
+  source:
+  - name: remastered\obj\P_EX030_NOBG_RTN.mdlx\-0.dds
+- name: remastered\obj\P_EX030_NOBG_RTN.mdlx\-1.dds
+  method: copy
+  source:
+  - name: remastered\obj\P_EX030_NOBG_RTN.mdlx\-1.dds
+- name: remastered\obj\P_EX030_NOBG_RTN.mdlx\-2.dds
+  method: copy
+  source:
+  - name: remastered\obj\P_EX030_NOBG_RTN.mdlx\-2.dds
+- name: remastered\obj\P_WI030.mdlx\-0.dds
+  method: copy
+  source:
+  - name: remastered\obj\P_WI030.mdlx\-0.dds
+- name: remastered\obj\P_WI030_RTN.mdlx\-0.dds
+  method: copy
+  source:
+  - name: remastered\obj\P_WI030_RTN.mdlx\-0.dds
+- name: remastered\obj\P_EX030_NM.mdlx\-0.dds
+  method: copy
+  source:
+  - name: remastered\obj\P_EX030_NM.mdlx\-0.dds
+- name: remastered\obj\P_EX030_NM.mdlx\-1.dds
+  method: copy
+  source:
+  - name: remastered\obj\P_EX030_NM.mdlx\-1.dds
+- name: remastered\obj\P_EX030_NM_RTN.mdlx\-0.dds
+  method: copy
+  source:
+  - name: remastered\obj\P_EX030_NM_RTN.mdlx\-0.dds
+- name: remastered\obj\P_EX030_NM_RTN.mdlx\-1.dds
+  method: copy
+  source:
+  - name: remastered\obj\P_EX030_NM_RTN.mdlx\-1.dds
+- name: remastered\obj\P_EX030_NM_RTN.mdlx\-2.dds
+  method: copy
+  source:
+  - name: remastered\obj\P_EX030_NM_RTN.mdlx\-2.dds
+- name: remastered\obj\P_EX030_XM.mdlx\-0.dds
+  method: copy
+  source:
+  - name: remastered\obj\P_EX030_XM.mdlx\-0.dds
+- name: remastered\obj\P_EX030_XM.mdlx\-1.dds
+  method: copy
+  source:
+  - name: remastered\obj\P_EX030_XM.mdlx\-1.dds
+- name: remastered\obj\P_EX030_XM_RTN.mdlx\-0.dds
+  method: copy
+  source:
+  - name: remastered\obj\P_EX030_XM_RTN.mdlx\-0.dds
+- name: remastered\obj\P_EX030_XM_RTN.mdlx\-1.dds
+  method: copy
+  source:
+  - name: remastered\obj\P_EX030_XM_RTN.mdlx\-1.dds
+- name: remastered\obj\P_EX030_XM_RTN.mdlx\-2.dds
+  method: copy
+  source:
+  - name: remastered\obj\P_EX030_XM_RTN.mdlx\-2.dds
+- name: remastered\obj\P_LK030.mdlx\-0.dds
+  method: copy
+  source:
+  - name: remastered\obj\P_LK030.mdlx\-0.dds
+- name: remastered\obj\P_LK030.mdlx\-1.dds
+  method: copy
+  source:
+  - name: remastered\obj\P_LK030.mdlx\-1.dds
+- name: remastered\obj\P_LK030_RTN.mdlx\-0.dds
+  method: copy
+  source:
+  - name: remastered\obj\P_LK030_RTN.mdlx\-0.dds
+- name: remastered\obj\P_LK030_RTN.mdlx\-1.dds
+  method: copy
+  source:
+  - name: remastered\obj\P_LK030_RTN.mdlx\-1.dds
+- name: remastered\obj\P_LK030_RTN.mdlx\-2.dds
+  method: copy
+  source:
+  - name: remastered\obj\P_LK030_RTN.mdlx\-2.dds
+- name: remastered\obj\P_EX030_TR.mdlx\-0.dds
+  method: copy
+  source:
+  - name: remastered\obj\P_EX030_TR.mdlx\-0.dds
+- name: remastered\obj\P_EX030_TR.mdlx\-1.dds
+  method: copy
+  source:
+  - name: remastered\obj\P_EX030_TR.mdlx\-1.dds
+- name: remastered\obj\P_EX030_TR.mdlx\-2.dds
+  method: copy
+  source:
+  - name: remastered\obj\P_EX030_TR.mdlx\-2.dds
+- name: remastered\obj\P_EX030_TR_RTN.mdlx\-0.dds
+  method: copy
+  source:
+  - name: remastered\obj\P_EX030_TR_RTN.mdlx\-0.dds
+- name: remastered\obj\P_EX030_TR_RTN.mdlx\-1.dds
+  method: copy
+  source:
+  - name: remastered\obj\P_EX030_TR_RTN.mdlx\-1.dds
+- name: remastered\obj\P_EX030_TR_RTN.mdlx\-2.dds
+  method: copy
+  source:
+  - name: remastered\obj\P_EX030_TR_RTN.mdlx\-2.dds
+- name: remastered\obj\P_EX030_TR_RTN.mdlx\-3.dds
+  method: copy
+  source:
+  - name: remastered\obj\P_EX030_TR_RTN.mdlx\-3.dds
+- name: remastered\obj\P_EX030_CA.mdlx\-0.dds
+  method: copy
+  source:
+  - name: remastered\obj\P_EX030_CA.mdlx\-0.dds
+- name: remastered\obj\P_EX030_CA.mdlx\-1.dds
+  method: copy
+  source:
+  - name: remastered\obj\P_EX030_CA.mdlx\-1.dds
+- name: remastered\obj\P_EX030_CA_RTN.mdlx\-0.dds
+  method: copy
+  source:
+  - name: remastered\obj\P_EX030_CA_RTN.mdlx\-0.dds
+- name: remastered\obj\P_EX030_CA_RTN.mdlx\-1.dds
+  method: copy
+  source:
+  - name: remastered\obj\P_EX030_CA_RTN.mdlx\-1.dds
+- name: remastered\obj\P_EX030_CA_RTN.mdlx\-2.dds
+  method: copy
+  source:
+  - name: remastered\obj\P_EX030_CA_RTN.mdlx\-2.dds
+- name: remastered\obj\P_EX030_DC.mdlx\-0.dds
+  method: copy
+  source:
+  - name: remastered\obj\P_EX030_DC.mdlx\-0.dds
+- name: remastered\obj\P_EX030_DC.mdlx\-1.dds
+  method: copy
+  source:
+  - name: remastered\obj\P_EX030_DC.mdlx\-1.dds
+- name: remastered\obj\P_EX030_DC_RTN.mdlx\-0.dds
+  method: copy
+  source:
+  - name: remastered\obj\P_EX030_DC_RTN.mdlx\-0.dds
+- name: remastered\obj\P_EX030_DC_RTN.mdlx\-1.dds
+  method: copy
+  source:
+  - name: remastered\obj\P_EX030_DC_RTN.mdlx\-1.dds
+- name: remastered\obj\P_EX030_DC_RTN.mdlx\-2.dds
+  method: copy
+  source:
+  - name: remastered\obj\P_EX030_DC_RTN.mdlx\-2.dds
